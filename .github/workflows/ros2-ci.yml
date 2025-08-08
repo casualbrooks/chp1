@@ -1,0 +1,31 @@
+
+name: ROS2 CI
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup ROS 2
+        uses: ros-tooling/setup-ros@v0.7
+        with:
+          required-ros-distributions: iron
+      - name: Build
+        uses: ros-tooling/action-ros-ci@v0.3
+        with:
+          target-ros2-distro: iron
+          package-name: |
+            chp1_bringup
+            chp1_perception
+            chp1_locomotion
+            chp1_manipulation
+            chp1_facerig
+            chp1_character
+            chp1_memory
+            chp1_voice
+            chp1_sim
