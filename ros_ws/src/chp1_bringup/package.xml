@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>chp1_bringup</name>
+  <version>0.0.1</version>
+  <description>Launch and configuration for CHP-1 humanoid platform.</description>
+  <maintainer email="devnull@example.com">CHP1 Team</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>rclcpp</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+</package>
